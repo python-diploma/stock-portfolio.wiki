@@ -30,8 +30,9 @@ An MVP solution that will allow a user to sign up/login and keep track of stocks
 
 * Decide client-side MVC to use (vanilla HTML vs React)
 * Create initial web app project
-* Add simple user authentication to project
+* Add simple user authentication to project 
 * Decide which API service to use
+* Decide which database to use (SQL / no-SQL)
 * Decide which visualization tool to use
 
 
