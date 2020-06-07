@@ -26,7 +26,7 @@ An MVP solution that will allow a user to sign up/login and keep track of stocks
 
 **Then** data is shown.
 
-#### Subtasks
+### Subtasks
 
 * Decide client-side MVC to use (vanilla HTML vs React)
 * Create initial web app project
