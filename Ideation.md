@@ -1,5 +1,3 @@
-# Welcome to the stock-portfolio wiki!
-
 ## Ideation
 ### Brainwriting session yielded some possibilities:
 + (healthcare) reminder app to remind one of healthy habits, e.g., drink water, do pushups, go for a walk, etc.
