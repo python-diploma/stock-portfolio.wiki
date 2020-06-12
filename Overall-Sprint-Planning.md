@@ -2,8 +2,8 @@ There are ten weeks or sprints of planning and development.
 
 ---
 
-### Sprint 1
-* setting up user stories, Wiki, and Projects with Kanban board.
+### [Sprint 1](https://github.com/python-diploma/stock-portfolio/wiki/Sprint-1-Planning)
+* setting up user stories, Wiki, Projects with Kanban board, and basic SPA website.
 
 ### Sprint 2
 
