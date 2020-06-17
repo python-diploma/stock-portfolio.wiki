@@ -5,6 +5,14 @@
 An MVP solution that will allow a user to sign up/login and keep track of stocks in portfolio. 
 
 ## User Stories
+[[SP 010] Setup basic SPA website](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-010%5D---Setup-basic-SPA-website)<br/>
+[[SP 020] Database Integration (User Table)](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-020%5D---Database-Integration-(User-Table))<br/>
+[[SP 030] User Authentication](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-030%5D---User-Authentication)<br/>
+[[SP 040] API Integration](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-040%5D----API-Integration)<br/>
+[[SP 050] Data Visualization](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-050%5D----Data-Visualization)<br/>
+
+
+## Details
 
 ### Web App
 
