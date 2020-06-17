@@ -1,4 +1,4 @@
-## LOE: 3 hrs
+## LOE: 6 hrs
 
 **As a** web developer,<br/>
 **I want** to integrate a SQL database into the web app<br/>
