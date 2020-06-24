@@ -2,7 +2,7 @@
 
 ## Outcome
 
-An MVP solution that will allow a user to sign up/login and keep track of stocks in portfolio. 
+An MVP solution that will allow a user to sign up/login and keep track of stocks in portfolio and see visualization of stock performance.
 
 ## User Stories
 [[SP 001] MVP Planning and User Story Development](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-001%5D-MVP-Planning-and-User-Story-Development)<br/>
