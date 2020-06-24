@@ -1,4 +1,4 @@
-## LOE: 2 hrs
+## LOE: 5 hrs
 
 **As a** web developer,<br/>
 **I want** to create the initial cut of the client-side MVC web app in React.js<br/>
