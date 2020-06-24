@@ -6,6 +6,7 @@ An MVP solution that will allow a user to sign up/login and keep track of stocks
 
 ## User Stories
 [[SP 001] MVP Planning and User Story Development](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-001%5D-MVP-Planning-and-User-Story-Development)<br/>
+[[SP 005] MVP and User Story refinement, architecture diagram](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-005%5D-MVP-and-User-Story-refinement,-architecture-diagram)<br/>
 [[SP 010] Setup basic SPA website](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-010%5D---Setup-basic-SPA-website)<br/>
 [[SP 020] Database Integration (User Table)](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-020%5D---Database-Integration-(User-Table))<br/>
 [[SP 030] User Authentication](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-030%5D---User-Authentication)<br/>
