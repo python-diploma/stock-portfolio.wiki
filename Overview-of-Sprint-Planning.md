@@ -2,7 +2,7 @@ There are ten weeks or sprints of planning and development.
 
 ---
 
-Sprint 1 - 2: MVP Planning and User Story development
+[Sprint 1 - 2: MVP Planning and User Story development](https://github.com/python-diploma/stock-portfolio/wiki/Sprint-1--&-2)
 
 Sprint 3 - 4: MVP and User Story refinement, architecture diagram
 
