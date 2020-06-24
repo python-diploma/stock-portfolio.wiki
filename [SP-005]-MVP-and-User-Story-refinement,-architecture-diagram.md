@@ -7,3 +7,6 @@
 ## AC:
 Having refined draft of sprint planning and user stories.<br/>
 Having solution architecture diagram for stock portfolio web app.
+
+
+[<< back to User Stories](https://github.com/python-diploma/stock-portfolio/wiki/Set-of-User-Stories)
