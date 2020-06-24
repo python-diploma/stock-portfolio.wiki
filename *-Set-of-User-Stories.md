@@ -4,6 +4,8 @@
 
 An MVP solution that will allow a user to sign up/login and keep track of stocks in portfolio and see visualization of stock performance.
 
+![architecture diagram](https://github.com/python-diploma/stock-portfolio/blob/master/architecture.png)
+
 ## User Stories
 [[SP 001] MVP Planning and User Story Development](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-001%5D-MVP-Planning-and-User-Story-Development)<br/>
 [[SP 005] MVP and User Story refinement, architecture diagram](https://github.com/python-diploma/stock-portfolio/wiki/%5BSP-005%5D-MVP-and-User-Story-refinement,-architecture-diagram)<br/>
