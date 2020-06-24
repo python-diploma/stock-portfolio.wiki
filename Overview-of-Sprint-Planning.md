@@ -1,7 +1,6 @@
 There are ten weeks or sprints of planning and development.
 
 ---
-### Overview of Sprint Planning
 
 Sprint 1 - 2: MVP Planning and User Story development
 
