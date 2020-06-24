@@ -6,7 +6,7 @@ There are ten weeks or sprints of planning and development.
 
 [Sprint 3 & 4: MVP and User Story refinement, architecture diagram](https://github.com/python-diploma/stock-portfolio/wiki/Sprint-3-&-4)
 
-Sprint 5 & 6: Web App and API functionality
+Sprint 5 & 6: Basic Web App and API functionality
 
 Sprint 7 & 8: User Authentication and Portfolio Profile
 
