@@ -1,4 +1,4 @@
-Welcome to the stock-portfolio wiki!
+### Welcome to the stock-portfolio wiki!
 
 Work in progress project for the summer of 2020.
 
