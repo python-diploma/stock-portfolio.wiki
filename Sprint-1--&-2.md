@@ -3,3 +3,6 @@
 + MVP Planning - web app, authentication, user/stock data tables, API, visualization, LOE estimates
 + User Story Development
 + Sprint planning / scheduling
+
+
+[<< back to Overview](https://github.com/python-diploma/stock-portfolio/wiki/*-Overview-of-Sprint-Planning)
