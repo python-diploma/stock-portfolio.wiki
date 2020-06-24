@@ -1,0 +1,10 @@
+## LOE: 5 hrs
+
+**As a** software engineer,<br/>
+**I want** to plan out major components for building a stock portfolio app<br/>
+**so that** I have a basic understanding of the components/tools needed and how to plan scheduling to have a finished product by end of week 10. 
+
+## AC:
+Having first draft of sprint planning and user stories.
+
+
