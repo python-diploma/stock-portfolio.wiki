@@ -8,5 +8,5 @@ Each week this project's code and Kanban board will be updated to demonstrate ho
 [User Story Template](https://github.com/python-diploma/stock-portfolio/wiki/User-Story-Template)<br/>
 
 [Overview of Sprint Planning](https://github.com/python-diploma/stock-portfolio/wiki/*-Overview-of-Sprint-Planning)<br/>
-[Set of User Stories](https://github.com/python-diploma/stock-portfolio/wiki/Set-of-User-Stories)<br/>
+[Set of User Stories](https://github.com/python-diploma/stock-portfolio/wiki/*-Set-of-User-Stories)<br/>
 
