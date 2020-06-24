@@ -8,4 +8,4 @@
 Having first draft of sprint planning and user stories.
 
 
-[<< back to User Stories](https://github.com/python-diploma/stock-portfolio/wiki/Set-of-User-Stories)
+[<< back to User Stories](https://github.com/python-diploma/stock-portfolio/wiki/*-Set-of-User-Stories)
