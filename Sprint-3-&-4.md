@@ -2,3 +2,6 @@
 
 + Updates and refinement to MVP and User Stories
 + Preliminary architecture diagram
+
+
+[<< back to Overview](https://github.com/python-diploma/stock-portfolio/wiki/*-Overview-of-Sprint-Planning)
